@@ -1,0 +1,11 @@
+0:0:0:0:0:0:0:1 - - [25/Jun/2026:10:40:00 +0700] "HEAD /test_db.jsp HTTP/1.1" 302 - http-bio-8080-exec-1 16
+0:0:0:0:0:0:0:1 - - [25/Jun/2026:10:40:01 +0700] "HEAD /login?error=please_login HTTP/1.1" 200 - http-bio-8080-exec-2 527
+0:0:0:0:0:0:0:1 - - [25/Jun/2026:10:40:01 +0700] "GET /test_db.jsp HTTP/1.1" 302 - http-bio-8080-exec-3 0
+0:0:0:0:0:0:0:1 - - [25/Jun/2026:10:40:01 +0700] "GET /login?error=please_login HTTP/1.1" 200 7185 http-bio-8080-exec-4 2
+0:0:0:0:0:0:0:1 - - [25/Jun/2026:10:40:19 +0700] "HEAD /student/test_db.jsp HTTP/1.1" 302 - http-bio-8080-exec-5 0
+0:0:0:0:0:0:0:1 - - [25/Jun/2026:10:40:19 +0700] "HEAD /login?error=please_login HTTP/1.1" 200 - http-bio-8080-exec-6 3
+0:0:0:0:0:0:0:1 - - [25/Jun/2026:10:40:19 +0700] "GET /student/test_db.jsp HTTP/1.1" 302 - http-bio-8080-exec-7 0
+0:0:0:0:0:0:0:1 - - [25/Jun/2026:10:40:19 +0700] "GET /login?error=please_login HTTP/1.1" 200 7185 http-bio-8080-exec-8 1
+0:0:0:0:0:0:0:1 - - [25/Jun/2026:10:40:41 +0700] "HEAD /assets/test_db.jsp HTTP/1.1" 200 - http-bio-8080-exec-9 3215
+0:0:0:0:0:0:0:1 - - [25/Jun/2026:10:40:41 +0700] "GET /assets/test_db.jsp HTTP/1.1" 200 823 http-bio-8080-exec-10 3
+0:0:0:0:0:0:0:1 - - [25/Jun/2026:10:41:04 +0700] "GET /home HTTP/1.1" 200 13484 http-bio-8080-exec-2 59

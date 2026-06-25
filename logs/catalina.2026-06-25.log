@@ -1,0 +1,42 @@
+25-Jun-2026 10:50:16.661 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/10.1.55
+25-Jun-2026 10:50:16.663 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          May 5 2026 13:33:02 UTC
+25-Jun-2026 10:50:16.663 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 10.1.55.0
+25-Jun-2026 10:50:16.663 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+25-Jun-2026 10:50:16.664 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+25-Jun-2026 10:50:16.664 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+25-Jun-2026 10:50:16.664 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Users\ADMIN\.jdks\openjdk-26.0.1
+25-Jun-2026 10:50:16.664 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           26.0.1+8-34
+25-Jun-2026 10:50:16.664 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Oracle Corporation
+25-Jun-2026 10:50:16.664 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         D:\download\duanweb
+25-Jun-2026 10:50:16.664 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         D:\download\apache-tomcat-10.1.55-windows-x64\apache-tomcat-10.1.55
+25-Jun-2026 10:50:16.672 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+25-Jun-2026 10:50:16.673 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+25-Jun-2026 10:50:16.673 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+25-Jun-2026 10:50:16.673 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+25-Jun-2026 10:50:16.673 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+25-Jun-2026 10:50:16.673 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=D:\download\apache-tomcat-10.1.55-windows-x64\apache-tomcat-10.1.55
+25-Jun-2026 10:50:16.673 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=D:\download\duanweb
+25-Jun-2026 10:50:16.673 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=D:\download\duanweb\temp
+25-Jun-2026 10:50:16.673 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=D:\download\duanweb\conf\logging.properties
+25-Jun-2026 10:50:16.673 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+25-Jun-2026 10:50:16.673 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -javaagent:C:\Program Files\JetBrains\IntelliJ IDEA 2026.1.1\lib\idea_rt.jar=55728
+25-Jun-2026 10:50:16.673 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dfile.encoding=UTF-8
+25-Jun-2026 10:50:16.673 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.stdout.encoding=UTF-8
+25-Jun-2026 10:50:16.673 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.stderr.encoding=UTF-8
+25-Jun-2026 10:50:16.675 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent Loaded Apache Tomcat Native library [2.0.14] using APR version [1.7.6].
+25-Jun-2026 10:50:16.680 INFO [main] org.apache.catalina.core.AprLifecycleListener.initializeSSL OpenSSL successfully initialized [OpenSSL 3.5.5 27 Jan 2026]
+25-Jun-2026 10:50:16.829 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+25-Jun-2026 10:50:16.836 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [286] milliseconds
+25-Jun-2026 10:50:16.860 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+25-Jun-2026 10:50:16.860 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/10.1.55]
+25-Jun-2026 10:50:16.872 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deploying deployment descriptor [D:\download\duanweb\conf\Catalina\localhost\chinese-learning-online.xml]
+25-Jun-2026 10:50:17.713 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+25-Jun-2026 10:50:17.762 SEVERE [main] org.apache.catalina.core.StandardContext.startInternal One or more Filters failed to start. Full details will be found in the appropriate container log file
+25-Jun-2026 10:50:17.762 SEVERE [main] org.apache.catalina.core.StandardContext.startInternal Context [/chinese-learning-online] startup failed due to previous errors
+25-Jun-2026 10:50:17.768 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deployment of deployment descriptor [D:\download\duanweb\conf\Catalina\localhost\chinese-learning-online.xml] has finished in [896] ms
+25-Jun-2026 10:50:17.770 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+25-Jun-2026 10:50:17.792 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [955] milliseconds
+25-Jun-2026 10:52:53.592 INFO [Thread-1] org.apache.coyote.AbstractProtocol.pause Pausing ProtocolHandler ["http-nio-8080"]
+25-Jun-2026 10:52:53.605 INFO [Thread-1] org.apache.catalina.core.StandardService.stopInternal Stopping service [Catalina]
+25-Jun-2026 10:52:53.606 INFO [Thread-1] org.apache.coyote.AbstractProtocol.stop Stopping ProtocolHandler ["http-nio-8080"]
+25-Jun-2026 10:52:53.609 INFO [Thread-1] org.apache.coyote.AbstractProtocol.destroy Destroying ProtocolHandler ["http-nio-8080"]
